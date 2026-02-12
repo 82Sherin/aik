@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <link rel="stylesheet" href="menu.css">
+    <script src="menu.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="#" class="nav-branding">AIK</a>
+
+            <ul class="nav-menu">
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link">Biljett</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#" class="dropdown-link">Årskort</a></li>
+                        <li><a href="tickets.html" class="dropdown-link">AIK-Halmstad<br>5/4 Kl:14.00</a></li>
+                        <li><a href="#" class="dropdown-link">Brommapojkarna-AIK<br>13/4 Kl:19.00</a></li>
+                        <li><a href="#" class="dropdown-link">AIK-Kalmar FF<br>19/4 Kl:14:00</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">Om oss</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">Kontakta oss</a>
+                </li>
+            </ul>
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+    <div class="slider">
+        <div class="img-slides">
+            <img class="" src="filling.jpg" alt="Filling">
+            <img class="img-slide" src="papagiannopoulos.jpg" alt="Papagiannopoulos">
+            <img class="img-slide" src="thychosen.jpg" alt="Thychosen">
+            <img class="img-slide" src="flataker.jpg" alt="Flatker">
+            <img class="img-slide" src="celina.jpg" alt="Celina">
+
+
+        </div>
+        <button class="prev" onclick="prevSlide()">&#10094</button>
+        <button class="next" onclick="nextSlide()">&#10095</button>
+
+    </div>
+
+
+</body>
+
+</html>

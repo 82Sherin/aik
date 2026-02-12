@@ -1,0 +1,323 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #080442 60%, #E3BB5D 100%);
+    min-height: 100vh;
+}
+
+header {}
+
+li {
+    list-style: none;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.navbar {
+    min-height: 70px;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 24px 0;
+}
+
+.nav-menu {
+    display: flex;
+    height: 70px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.nav-item {
+    position: relative;
+}
+
+.nav-branding {
+    font-size: 2rem;
+}
+
+.nav-link {
+    transition: 0.7s ease;
+}
+
+.nav-link:hover {
+    background-color: #E3BB5D;
+}
+
+/* Dropdown menu styling */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    list-style: none;
+    min-width: 200px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    border-radius: 4px;
+    margin-top: 0.5rem;
+    padding: 0.5rem 0;
+}
+
+.dropdown-menu li {
+    border-bottom: 1px solid;
+    border-top: 1px solid;
+}
+
+.dropdown-menu li:last-child {
+    border-bottom: none;
+}
+
+.dropdown-link {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.75rem 1rem;
+    display: block;
+    transition: all 0.3s ease;
+}
+
+.dropdown-link:hover {
+    background-color: #E3BB5D;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+
+}
+
+.hamburger {
+    display: none;
+    cursor: pointer;
+}
+
+.bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    background-color: white;
+}
+
+.ticket-btn {
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+    padding-top: 40%;
+    flex-wrap: wrap;
+
+
+}
+
+.north-btn {
+    background-color: #E3BB5D;
+    color: #fff;
+    border-radius: 20%;
+    padding: 2%;
+    border: none;
+    cursor: pointer;
+
+}
+
+.east-btn {
+    background-color: #E3BB5D;
+    color: #fff;
+    border-radius: 20%;
+    padding: 2%;
+    border: none;
+    cursor: pointer;
+
+}
+
+.west-btn {
+    background-color: #E3BB5D;
+    color: #fff;
+    border-radius: 20%;
+    padding: 2%;
+    border: none;
+    cursor: pointer;
+
+}
+
+.family-btn {
+    background-color: #E3BB5D;
+    color: #fff;
+    border-radius: 20%;
+    padding: 2%;
+    border: none;
+    cursor: pointer;
+
+}
+
+/* Ticket menu styling */
+.north-menu,
+.east-menu,
+.west-menu,
+.family-menu {
+    display: none;
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+.north-tickets,
+.east-tickets,
+.west-tickets,
+.family-tickets {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 1.5rem;
+}
+
+.ticket-item {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.ticket-item:last-child {
+    margin-bottom: 0;
+}
+
+.ticket-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.ticket-name {
+    font-weight: 700;
+    color: #080442;
+    font-size: 1.1rem;
+}
+
+.ticket-details {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.ticket-pricing {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 0.5rem 0;
+}
+
+.price-group {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.ticket-checkbox {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: #E3BB5D;
+}
+
+.price-group label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    flex: 1;
+}
+
+.price-label {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.ticket-price,
+.ticket-price-reduced {
+    font-weight: bold;
+    color: #080442;
+    font-size: 1.1rem;
+}
+
+
+
+
+
+
+@media(max-width:768px) {
+    .hamburger {
+        display: block;
+    }
+
+    .hamburger.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    .hamburger.active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .hamburger.active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    .nav-menu {
+        position: fixed;
+        z-index: 99;
+        left: -100%;
+        top: 70px;
+        gap: 0;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        transition: all .3s;
+        background: linear-gradient(135deg, #080442 60%, #E3BB5D 100%);
+        height: auto;
+    }
+
+    .nav-item {
+        margin: 16px 0;
+        display: none;
+    }
+
+    .nav-menu.active {
+        left: 0;
+        height: auto;
+        padding-bottom: 2rem;
+    }
+
+    .nav-menu.active .nav-item {
+        display: block;
+    }
+
+    /* Mobile dropdown styling */
+    .dropdown-menu {
+        position: static;
+        display: none;
+        margin-top: 0.5rem;
+        box-shadow: none;
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .dropdown.active .dropdown-menu {
+        display: block;
+    }
+
+    .dropdown-link:hover {
+        background-color: rgba(227, 187, 93, 0.4);
+        color: white;
+    }
+}

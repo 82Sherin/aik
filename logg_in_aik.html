@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In AIK</title>
+    <link rel="stylesheet" href="logg_in_aik.css">
+    <script src="logg_in_aik.js" defer></script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="form-container">
+            <div class="form-header">
+                <p>Please enter your details</p>
+                <h1>AIK</h1>
+            </div>
+            <div id="error"></div>
+            <form id="form-box">
+                <div class="input-group">
+                    <input type="text" id="email" class="input-field" placeholder=" ">
+                    <label for="email" class="floating-label">e-mail</label>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="password" class="input-field" placeholder=" ">
+                    <label for="password" class="floating-label">6/10 characters</label>
+                    <div class="eye-icon">👁</div>
+                </div>
+                <div class="input-group checkbox-group">
+                    <div class="form-col rember-me">
+                        <input type="checkbox" id="rember-me-checkbox" class="checkbox-field">
+                        <label for="rember-me-checkbox">Remember me</label>
+                    </div>
+                    <div class="form-col">
+                        <a href="#" class="form-link">Forgot password?</a>
+                    </div>
+                </div>
+                <button type="submit" class="form-btn--submit">Sign In</button>
+            </form>
+            <div class="form-divider">
+                <p>Or</p>
+            </div>
+            <div class="form-bottom">
+                <div class="form-socials">
+                    <button type="button" class="form-btn form-btn--social">G</button>
+                    <button type="button" class="form-btn form-btn--social">f</button>
+                    <button type="button" class="form-btn form-btn--social">A</button>
+                </div>
+                <p>Don't have an account? <a href="#" class="form-link">Sign up</a></p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

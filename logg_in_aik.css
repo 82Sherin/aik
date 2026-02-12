@@ -1,0 +1,237 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ body {
+     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+     background: linear-gradient(135deg, #080442 60%, #E3BB5D 100%);
+     min-height: 100vh;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     padding: 20px;
+ }
+
+ .container {
+     background: white;
+     border-radius: 20px;
+     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+     padding: 40px;
+     width: 100%;
+     max-width: 440px;
+ }
+
+ .form-header {
+     text-align: center;
+     margin-bottom: 30px;
+ }
+
+ .form-header p {
+     color: #6b7280;
+     font-size: 14px;
+     margin-bottom: 8px;
+ }
+
+ .form-header h1 {
+     background: linear-gradient(135deg, #080442 30%, #E3BB5D 100%);
+     -webkit-background-clip: text;
+     -webkit-text-fill-color: transparent;
+     background-clip: text;
+     font-size: 40px;
+     font-weight: 700;
+ }
+
+ .form-box {
+     display: flex;
+     flex-direction: column;
+     gap: 20px;
+ }
+
+ .input-group {
+     position: relative;
+ }
+
+ .input-field {
+     width: 100%;
+     padding: 16px 16px;
+     border: 2px solid #e5e7eb;
+     border-radius: 10px;
+     font-size: 16px;
+     transition: all 0.3s ease;
+     background: white;
+ }
+
+ .input-field:focus {
+     outline: none;
+     border-color: #667eea;
+     box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+ }
+
+ .input-field:focus+.floating-label,
+ .input-field:not(:placeholder-shown)+.floating-label {
+     top: -10px;
+     left: 12px;
+     font-size: 12px;
+     background: white;
+     padding: 0 6px;
+     color: #667eea;
+ }
+
+ .floating-label {
+     position: absolute;
+     left: 16px;
+     top: 16px;
+     color: #9ca3af;
+     font-size: 16px;
+     pointer-events: none;
+     transition: all 0.3s ease;
+     text-transform: capitalize;
+ }
+
+ .eye-icon {
+     position: absolute;
+     right: 16px;
+     top: 16px;
+     color: #9ca3af;
+     cursor: pointer;
+     user-select: none;
+ }
+
+ .checkbox-group {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     margin-top: 5px;
+ }
+
+ .rember-me {
+     display: flex;
+     align-items: center;
+     gap: 8px;
+ }
+
+ .checkbox-field {
+     width: 18px;
+     height: 18px;
+     cursor: pointer;
+     accent-color: #667eea;
+ }
+
+ .rember-me label {
+     color: #4b5563;
+     font-size: 14px;
+     cursor: pointer;
+ }
+
+ .form-link {
+     color: #080442;
+     text-decoration: none;
+     font-size: 14px;
+     font-weight: 500;
+     transition: color 0.3s ease;
+ }
+
+ .form-link:hover {
+     color: #E3BB5D;
+     text-decoration: underline;
+ }
+
+ .form-btn--submit {
+     width: 100%;
+     padding: 16px;
+     background: linear-gradient(135deg, #080442 60%, #E3BB5D 100%);
+     color: #E3BB5D;
+     border: none;
+     border-radius: 10px;
+     font-size: 16px;
+     font-weight: 600;
+     cursor: pointer;
+     transition: transform 0.2s ease, box-shadow 0.2s ease;
+     margin-top: 10px;
+ }
+
+ .form-btn--submit:hover {
+     transform: translateY(-2px);
+     box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+ }
+
+ .form-btn--submit:active {
+     transform: translateY(0);
+ }
+
+ .form-divider {
+     text-align: center;
+     margin: 30px 0;
+     position: relative;
+ }
+
+ .form-divider::before,
+ .form-divider::after {
+     content: '';
+     position: absolute;
+     top: 50%;
+     width: 42%;
+     height: 1px;
+     background: #e5e7eb;
+ }
+
+ .form-divider::before {
+     left: 0;
+ }
+
+ .form-divider::after {
+     right: 0;
+ }
+
+ .form-divider p {
+     color: #9ca3af;
+     font-size: 14px;
+ }
+
+ .form-bottom {
+     text-align: center;
+ }
+
+ .form-socials {
+     display: flex;
+     gap: 12px;
+     justify-content: center;
+     margin-bottom: 20px;
+ }
+
+ .form-btn--social {
+     width: 50px;
+     height: 50px;
+     border: 2px solid #e5e7eb;
+     border-radius: 10px;
+     background: white;
+     cursor: pointer;
+     transition: all 0.3s ease;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 20px;
+ }
+
+ .form-btn--social:hover {
+     border-color: #667eea;
+     transform: translateY(-2px);
+     box-shadow: 0 5px 15px rgba(102, 126, 234, 0.2);
+ }
+
+ .form-bottom>p {
+     color: #6b7280;
+     font-size: 14px;
+ }
+
+ @media (max-width: 480px) {
+     .container {
+         padding: 30px 20px;
+     }
+
+     .form-header h1 {
+         font-size: 28px;
+     }
+ }

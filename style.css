@@ -1,0 +1,138 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ body {
+     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+     background: linear-gradient(135deg, #080442 60%, #E3BB5D 100%);
+     min-height: 100vh;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     padding: 20px;
+ }
+
+ /* Hidden audio element for background music */
+ .hidden-audio {
+     position: absolute;
+     opacity: 0;
+     pointer-events: none;
+ }
+
+ /* Play button styling */
+ .play-button {
+     position: absolute;
+     top: 10%;
+     left: 10%;
+     transform: translate(-50%, -50%);
+     width: 80px;
+     height: 80px;
+     background-color: #E3BB5D;
+     border: none;
+     border-radius: 50%;
+     cursor: pointer;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+     transition: all 0.3s ease;
+     z-index: 1000;
+ }
+
+ .play-button:hover {
+     transform: translate(-50%, -50%) scale(1.1);
+     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+ }
+
+ .play-button:active {
+     transform: translate(-50%, -50%) scale(0.95);
+ }
+
+ /* Play icon triangle */
+ .play-icon {
+     width: 0;
+     height: 0;
+     border-left: 20px solid #080442;
+     border-top: 12px solid transparent;
+     border-bottom: 12px solid transparent;
+     margin-left: 5px;
+ }
+
+ /* Login button styling */
+ .login-btn {
+     position: absolute;
+     top: 10%;
+     right: 5%;
+     padding: 15px 30px;
+     background-color: #E3BB5D;
+     color: #080442;
+     text-decoration: none;
+     font-size: 18px;
+     font-weight: 600;
+     border-radius: 25px;
+     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+     transition: all 0.3s ease;
+     z-index: 1000;
+ }
+
+ .login-btn:hover {
+     transform: scale(1.05);
+     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+     background-color: #f0c970;
+ }
+
+ .login-btn:active {
+     transform: scale(0.98);
+ }
+
+ /* Center image container */
+ .image-container {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     max-width: 600px;
+     width: 100%;
+ }
+
+ .center-image {
+     max-width: 100%;
+     height: auto;
+     border-radius: 20px;
+     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+     animation: fadeIn 1s ease-in;
+ }
+
+ @keyframes fadeIn {
+     from {
+         opacity: 0;
+         transform: scale(0.9);
+     }
+
+     to {
+         opacity: 1;
+         transform: scale(1);
+     }
+ }
+
+ @media (max-width: 768px) {
+     .play-button {
+         width: 60px;
+         height: 60px;
+         top: 8%;
+         left: 8%;
+     }
+
+     .play-icon {
+         border-left: 15px solid #080442;
+         border-top: 9px solid transparent;
+         border-bottom: 9px solid transparent;
+     }
+
+     .login-btn {
+         padding: 12px 24px;
+         font-size: 16px;
+         right: 5%;
+     }
+ }
