@@ -90,6 +90,10 @@
      text-transform: capitalize;
  }
 
+ .floating-label.hidden {
+     display: none !important;
+ }
+
  .eye-icon {
      position: absolute;
      right: 16px;

@@ -54,7 +54,7 @@ const slides = document.querySelectorAll(".img-slides img");
 let slideIndex = 0;
 let intervalId = null;
 
-//InitializeSlider();
+
 document.addEventListener("DOMContentLoaded", initializeSlider);
 
 //Show the first img when we call this function
