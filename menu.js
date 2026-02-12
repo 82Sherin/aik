@@ -12,7 +12,7 @@ const dropdown = document.querySelector(".dropdown");
 hamburger.addEventListener("click", () => {
     hamburger.classList.toggle("active");
     navMenu.classList.toggle("active");
-})
+});
 
 // Handle dropdown clicks
 document.querySelectorAll(".nav-link").forEach(n => {
@@ -27,7 +27,7 @@ document.querySelectorAll(".nav-link").forEach(n => {
             navMenu.classList.remove("active");
         }
     })
-})
+});
 
 // Close menu when clicking on a dropdown link
 document.querySelectorAll(".dropdown-link").forEach(link => {
@@ -54,10 +54,10 @@ const slides = document.querySelectorAll(".img-slides img");
 let slideIndex = 0;
 let intervalId = null;
 
-//initializeSlider();
+//InitializeSlider();
 document.addEventListener("DOMContentLoaded", initializeSlider);
 
-//show the first img when we call this function
+//Show the first img when we call this function
 function initializeSlider() {
     if (slides.length > 0) {
         slides[slideIndex].classList.add("displaySlide");
@@ -65,7 +65,7 @@ function initializeSlider() {
 
     }
 }
-// show img index for the next img we will go to
+// Show img index for the next img we will go to
 function showSlide(index) {
     // the img will go around
     if (index >= slides.length) {
@@ -84,7 +84,7 @@ function showSlide(index) {
 
 }
 function prevSlide() {
-    clearInterval(intervalId); //if the user press previus btn the interval stops.
+    clearInterval(intervalId); //if the user press previous btn the interval stops.
     slideIndex--;
     showSlide(slideIndex);
 

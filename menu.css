@@ -48,7 +48,8 @@ a {
 }
 
 .nav-link:hover {
-    background-color: #E3BB5D;
+    background-color: rgba(227, 187, 93, 0.4);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
 }
 
 /* Dropdown menu styling */
@@ -83,8 +84,7 @@ a {
 }
 
 .dropdown-link:hover {
-    background-color: #E3BB5D;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    background-color: rgba(227, 187, 93, 0.4)
 }
 
 .dropdown:hover .dropdown-menu {

@@ -29,7 +29,7 @@
      transform: translate(-50%, -50%);
      width: 80px;
      height: 80px;
-     background-color: #E3BB5D;
+     background-color: rgba(227, 187, 93, 0.4);
      border: none;
      border-radius: 50%;
      cursor: pointer;
@@ -54,7 +54,7 @@
  .play-icon {
      width: 0;
      height: 0;
-     border-left: 20px solid #080442;
+     border-left: 20px solid #fff;
      border-top: 12px solid transparent;
      border-bottom: 12px solid transparent;
      margin-left: 5px;
@@ -66,8 +66,8 @@
      top: 10%;
      right: 5%;
      padding: 15px 30px;
-     background-color: #E3BB5D;
-     color: #080442;
+     background-color: rgba(227, 187, 93, 0.4);
+     color: #fff;
      text-decoration: none;
      font-size: 18px;
      font-weight: 600;
@@ -80,7 +80,7 @@
  .login-btn:hover {
      transform: scale(1.05);
      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
-     background-color: #f0c970;
+     background-color: rgba(227, 187, 93, 0.4);
  }
 
  .login-btn:active {
@@ -125,7 +125,7 @@
      }
 
      .play-icon {
-         border-left: 15px solid #080442;
+         border-left: 15px solid #fff;
          border-top: 9px solid transparent;
          border-bottom: 9px solid transparent;
      }
