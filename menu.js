@@ -73,7 +73,7 @@ function showSlide(index) {
 
     }
     else if (index < 0) {
-        slideIndex = slide.length - 1;
+        slideIndex = slides.length - 1;
 
     }
 

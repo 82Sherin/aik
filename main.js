@@ -6,7 +6,6 @@ window.addEventListener("load", function () {
     // Auto-play audio on page load
     audio.play().catch(error => {
         // Some browsers block autoplay, so keep button visible if it fails
-        console.log("Autoplay blocked, user must click play button");
     });
 
     // Toggle play/stop
